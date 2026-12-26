@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10091e">
+  <title>ONLY YOU — SHAHD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">ONLY <span>YOU</span></a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="تشغيل الموسيقى">♫ <span>الموسيقى</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <p class="eyebrow">A LITTLE UNIVERSE, JUST FOR YOU</p>
+      <h1>SHAH<span class="pink">E</span>D</h1>
+      <p class="hero-copy">في وسط زحمة الدنيا… فيه حكاية ليها مكانها الخاص.</p>
+      <button class="primary-btn" id="startBtn">اكتشفي عالمك <span>✦</span></button>
+      <div class="scroll-hint">انزلي واكتشفي <span>↓</span></div>
+    </section>
+
+    <section class="intro reveal" id="letter">
+      <div class="section-kicker">01 / A NOTE FOR YOU</div>
+      <h2>إلى شهد، <em>بكل الود</em></h2>
+      <div class="letter-card">
+        <div class="sparkle">✧</div>
+        <p>مش لازم يكون فيه مناسبة عشان نفتكر الناس اللي وجودهم بيخلّي الأيام ألطف. دي مساحة صغيرة معمولة مخصوص عشان تجمع شوية من لحظاتنا وكلام حلو يستاهل يتقال.</p>
+        <p class="signature">— علي</p>
+      </div>
+    </section>
+
+    <section class="memories reveal" id="memories">
+      <div class="section-kicker">02 / OUR LITTLE MOMENTS</div>
+      <h2>ذكريات <em>بتفضل منوّرة</em></h2>
+      <p class="section-desc">كل صورة وراها حكاية… اختاري صورة عشان تشوفيها أكبر.</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="surprise reveal" id="surprise">
+      <div class="section-kicker">03 / A SECRET GIFT</div>
+      <h2>فيه حاجة <em>مستخبية ليكي</em></h2>
+      <p class="section-desc">اضغطي على الظرف وافتحي الرسالة.</p>
+      <button class="envelope" id="envelope" aria-label="افتحي الرسالة">
+        <span class="env-flap"></span><span class="env-heart">♥</span><span class="env-label">OPEN</span>
+      </button>
+      <div class="surprise-message" id="surpriseMessage" hidden>
+        <h3>رسالة صغيرة</h3>
+        <p>يا شهد، أتمنى تفضلي دايمًا محاطة بالفرحة والطمأنينة، وتكون الأيام الجاية مليانة لحظات حلوة وذكريات أجمل. شكرًا على كل لحظة جميلة.</p>
+        <span>✦</span>
+      </div>
+    </section>
+
+    <section class="finale reveal">
+      <div class="final-heart">♥</div>
+      <p class="eyebrow">ENDLESS LITTLE MOMENTS</p>
+      <h2>الحكاية <em>لسه مكملة</em></h2>
+      <p>With love, Ali</p>
+      <a href="#home" class="back-top">ارجعي للبداية ↑</a>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="closeLightbox" aria-label="إغلاق">×</button>
+    <img id="lightboxImg" alt="ذكرى من الصور">
+  </div>
+  <audio id="bgMusic" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
